@@ -1,0 +1,28 @@
+{
+  "students": [
+    {
+      "name": "Anjaly Krishna M",
+      "course": "JavaScript",
+      "email": "krishnaanjaly102@gmail.com",
+      "id": 1
+    },
+    {
+      "name": "Arunima K",
+      "course": "Python",
+      "email": "arunima@gmail.com",
+      "id": 2
+    },
+    {
+      "name": "Hari",
+      "course": "python",
+      "email": "hari001@gmail.com",
+      "id": 3
+    },
+    {
+      "name": "Aiswarya S Lakshmi",
+      "course": "MEARN",
+      "email": "aiswarya12@gmail.com",
+      "id": 4
+    }
+  ]
+}
